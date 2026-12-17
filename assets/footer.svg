@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="alt bilgi">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#304B8E"/>
+      <stop offset="1" stop-color="#4688BD"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 40 C 200 0, 400 80, 600 40 S 1000 0, 1200 40 L1200 120 L0 120 Z" fill="#83D7EA" opacity="0.35"/>
+  <path d="M0 62 C 240 28, 460 96, 700 60 S 1040 30, 1200 58 L1200 120 L0 120 Z" fill="url(#g)"/>
+  <text x="600" y="100" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2" fill="#F0EFE0">Görüntüden anlam, veriden tahmin.</text>
+</svg>

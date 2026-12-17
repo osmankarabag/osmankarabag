@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Telco Churn Tahmini">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#83D7EA"/><stop offset="0.5" stop-color="#4688BD"/><stop offset="1" stop-color="#304B8E"/></linearGradient></defs>
+<rect x="1" y="1" width="598" height="248" rx="16" fill="#F0EFE0" stroke="#83D7EA" stroke-width="2"/>
+<rect x="1" y="24" width="6" height="202" rx="3" fill="url(#s)"/>
+<g fill="none" stroke="#83D7EA" stroke-width="3" stroke-linecap="round"><path d="M536 28 H572 V64"/><path d="M572 186 V222 H536"/></g>
+<rect x="32" y="26" width="114" height="24" rx="12" fill="#304B8E"/>
+<text x="89.0" y="43" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#F0EFE0">VERİ BİLİMİ</text>
+<text x="32" y="90" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#304B8E">Telco Churn Tahmini</text>
+<text x="32" y="116" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#4688BD">LightGBM · FastAPI · Docker</text>
+<text x="32" y="150" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#304B8E" opacity="0.85">7.043 müşteride abonelik bırakma</text>
+<text x="32" y="172" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#304B8E" opacity="0.85">tahmini, 10 model karşılaştırması.</text>
+<rect x="32" y="196" width="132" height="30" rx="15" fill="#304B8E"/>
+<text x="98.0" y="216" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#F0EFE0">ROC-AUC 0.84</text>
+<rect x="174" y="196" width="123" height="30" rx="15" fill="#83D7EA"/>
+<text x="235.5" y="216" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#304B8E">Recall 0.79</text>
+</svg>

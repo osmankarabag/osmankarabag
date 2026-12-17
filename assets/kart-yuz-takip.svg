@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Gerçek Zamanlı Yüz Takibi">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#83D7EA"/><stop offset="0.5" stop-color="#4688BD"/><stop offset="1" stop-color="#304B8E"/></linearGradient></defs>
+<rect x="1" y="1" width="598" height="248" rx="16" fill="#F0EFE0" stroke="#83D7EA" stroke-width="2"/>
+<rect x="1" y="24" width="6" height="202" rx="3" fill="url(#s)"/>
+<g fill="none" stroke="#83D7EA" stroke-width="3" stroke-linecap="round"><path d="M536 28 H572 V64"/><path d="M572 186 V222 H536"/></g>
+<rect x="32" y="26" width="135" height="24" rx="12" fill="#304B8E"/>
+<text x="99.5" y="43" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#F0EFE0">GÖRÜNTÜ İŞLEME</text>
+<text x="32" y="90" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#304B8E">Gerçek Zamanlı Yüz Takibi</text>
+<text x="32" y="116" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#4688BD">YOLOv8 · OpenCV · PID · Arduino</text>
+<text x="32" y="150" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#304B8E" opacity="0.85">Yüzü tespit edip pan-tilt kamerayla</text>
+<text x="32" y="172" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#304B8E" opacity="0.85">görüntünün merkezinde tutan sistem.</text>
+<rect x="32" y="196" width="149" height="30" rx="15" fill="#304B8E"/>
+<text x="106.5" y="216" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#F0EFE0">Precision 0.88</text>
+<rect x="191" y="196" width="115" height="30" rx="15" fill="#83D7EA"/>
+<text x="248.5" y="216" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#304B8E">mAP50 0.75</text>
+</svg>

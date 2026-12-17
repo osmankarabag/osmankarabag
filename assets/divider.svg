@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="ayraç">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#83D7EA" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#4688BD"/>
+      <stop offset="0.7" stop-color="#304B8E"/>
+      <stop offset="1" stop-color="#83D7EA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11" width="1200" height="2" rx="1" fill="url(#g)"/>
+  <circle cx="584" cy="12" r="4" fill="#83D7EA"/>
+  <circle cx="600" cy="12" r="5" fill="#4688BD"/>
+  <circle cx="616" cy="12" r="4" fill="#304B8E"/>
+</svg>
