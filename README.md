@@ -4,7 +4,7 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/osman-karaba%C4%9F/"><img src="https://img.shields.io/badge/LinkedIn-304B8E?style=for-the-badge&logo=linkedin&logoColor=F0EFE0" alt="LinkedIn"></a> <img src="https://img.shields.io/badge/Odak-Bilgisayarlı_Görü-4688BD?style=for-the-badge&labelColor=304B8E" alt="Odak: Bilgisayarlı Görü">
+<a href="https://www.linkedin.com/in/osman-karabag/"><img src="https://img.shields.io/badge/LinkedIn-304B8E?style=for-the-badge&logo=linkedin&logoColor=F0EFE0" alt="LinkedIn"></a> <img src="https://img.shields.io/badge/Odak-Bilgisayarlı_Görü-4688BD?style=for-the-badge&labelColor=304B8E" alt="Odak: Bilgisayarlı Görü">
 
 </div>
 
